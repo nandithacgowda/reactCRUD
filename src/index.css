@@ -1,0 +1,167 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #e6e9ff);
+  margin: 0;
+  padding: 20px;
+}
+
+div {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #3a3a3a;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #6b73ff, #000dff);
+}
+
+button:first-of-type {
+  margin-right: 5px;
+}
+
+/* Add button */
+div > button {
+  display: block;
+  margin: 0 auto 25px auto;
+  font-size: 16px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  font-weight: 600;
+}
+
+div > button:hover {
+  background: linear-gradient(135deg, #3ce37b, #2ee6c1);
+  transform: scale(1.08);
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  background-color: #fafafa;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f8ff;
+}
+
+tr:hover {
+  background-color: #eef3ff;
+  transition: 0.2s;
+}
+
+/* Delete & Update buttons */
+td button {
+  margin: 0 5px;
+  font-size: 13px;
+}
+
+td button:nth-child(1) {
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+
+td button:nth-child(2) {
+  background: linear-gradient(135deg, #ff5858, #f857a6);
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d3cce3, #e9e4f0);
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+
+form {
+  background: #fff;
+  width: 400px;
+  margin: 40px auto;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+form:hover {
+  transform: scale(1.02);
+}
+
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #6b73ff;
+  box-shadow: 0 0 5px rgba(107, 115, 255, 0.4);
+}
+
+#submit {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+#submit:hover {
+  background: linear-gradient(135deg, #6b73ff, #000dff);
+  transform: scale(1.05);
+}
